@@ -1,23 +1,7 @@
 # TG Works
 
-Mechanical design, practical hardware and engineering software.
+I’m a mechanical design engineer. I like taking a part from a sketch to the shop, then building a test to find out what I missed.
 
-I connect CAD, prototyping, fabrication and test automation to make engineering decisions visible and repeatable.
+Right now I’m working on a **[roof rack for my 1998 4Runner](https://tg-works.github.io/portfolio/projects/4runner/#rack)**. I split the rail into ten pieces so I can print it full size and check the fit before cutting metal.
 
-[Explore the portfolio](https://tg-works.github.io/Protfolio/) · [Browse all projects](https://tg-works.github.io/Protfolio/#projects)
-
-## Project areas
-
-- **Vehicle engineering:** 4Runner systems, roof rack, cargo drawers, bump-stop concepts and motorcycle development.
-- **Design & testing:** product development, battery-test instrumentation and fabrication.
-- **Engineering software:** Engineering Helper and local CAD automation.
-- **Creative coding:** Rose Studio and browser visualization experiments.
-- **Media tooling:** Viral Engine AI development overview.
-
-The portfolio labels concepts, CAD studies, untested prototypes and professional summaries separately. The roof rack includes stationary fit-check STL files; design artifacts are not validated production hardware.
-
-## Tools
-
-SolidWorks · Fusion · OpenSCAD · Python · LabVIEW · JavaScript · CAD/CAM · DAQ · machining · welding · 3D printing
-
-Use the [project directory](https://tg-works.github.io/Protfolio/#projects) for case studies, reviewed sources and current status.
+[View my portfolio](https://tg-works.github.io/portfolio/) · [Motorcycles](https://tg-works.github.io/portfolio/projects/motorcycles/) · [Design & testing](https://tg-works.github.io/portfolio/projects/engineering/) · [Tools & experiments](https://tg-works.github.io/portfolio/projects/tools/)
